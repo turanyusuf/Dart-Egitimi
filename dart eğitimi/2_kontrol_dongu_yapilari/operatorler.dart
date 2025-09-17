@@ -32,4 +32,49 @@ void main(List<String> args) {
   if (sayi2 == sayi1) {
     print("Sayı 2 sayı 1 ile aynı.");
   }
+
+  if (sayi1 > 10 && sayi1 < 20) {
+    print("Şartı sağlıyor.");
+  } else {
+    print("Şartı sağlamıyor.");
+  }
+
+  if (sayi1 > 10 || sayi1 < 20) {
+    print("Şartı sağlıyor.");
+  } else {
+    print("Şartı sağlamıyor.");
+  }
+
+  bool ogrenciMi = false;
+  if (!ogrenciMi) {
+    print("Öğrenci");
+  } else {
+    print("Öğrenci değil");
+  }
+
+  var s1 = 11, s2 = 22;
+  s1 = ++s2;
+  s2 = s1++;
+  print("Son değerler: $s1 $s2");
+
+  s1 = s1 + 5;
+  s1 += 5; // s1 = s1 + 5; ile aynı anlama geliyor.
+  s1 -= 5; // s1 = s1 - 5; ile aynı anlama geliyor.
+
+  /* İşlem Önceliği 
+  
+  () Parantez içi
+  ++ ve -- değişkenden önce gelenler 
+  * ve / 
+  + ve -
+  = atama
+  ++ ve -- değişkenden sonra gelenler
+
+  */
+
+  var say1 = 10, say2 = 5;
+  double result = 0;
+
+  result = (say1 * say2 + 4 / 2) + (say1++ * say2) + (++say1);
+  print(result);
 }
